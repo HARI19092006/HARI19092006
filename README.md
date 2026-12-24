@@ -1,7 +1,6 @@
 # Hi, I'm Harish Kumar V 👋
 
-B.Tech Computer Science and Engineering student at SRM IST, Ramapuram.
-I build full-stack web applications,Python-based AI and data projects,AI-ML based projects and Java based also.
+I’m a B.Tech Computer Science and Engineering student at SRM IST, Ramapuram. I build full-stack web applications, Java-based applications, and Python projects involving AI, machine learning, and data analysis.
 
 - 🎓 B.Tech CSE, SRM Institute of Science and Technology
 - 💻 Currently working with Java and full-stack development
