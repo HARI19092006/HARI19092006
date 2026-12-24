@@ -27,6 +27,10 @@ A personal portfolio showcasing my projects, skills, and experience.
 **Tech:** React, TypeScript, Vite  
 [View repository](https://github.com/HARI19092006/Harish-Portfolio) · [Live portfolio](https://harish-portfolio-hk.vercel.app/)
 
+## Research
+
+- AI Fitness and Nutrition project paper — Accepted by IJIRT (Paper ID: 209928; publication pending)
+
 ## Skills
 
 **Languages:** Java, Python, JavaScript  
