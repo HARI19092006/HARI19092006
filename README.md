@@ -48,7 +48,7 @@ A personal portfolio showcasing my projects, skills, and experience.
 - Intro to AI: A Beginner's Guide to Artificial Intelligence — Udemy
 - Software Engineer Intern Role Certification Test — HackerRank
 - Mini Hackathon participant — EmergeX 2K26, VELS Institute of Science, Technology and Advanced Studies
-- Dkoder 24-Hour Hackathon participant
+- Dkoder 24-Hour Hackathon 3rd place 
 
 ## Contact
 
